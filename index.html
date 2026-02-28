@@ -1,0 +1,493 @@
+
+		<!DOCTYPE html>
+		<html lang="en">
+		<head>
+			<meta charset="UTF-8">
+			<meta name="viewport" content="width=device-width, initial-scale=1.0">
+			
+			<style>*  {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body  {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #333;
+}
+.hero  {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+  max-width: 600px;
+  margin: 0 auto 40px;
+}
+.hero h1  {
+  font-size: 2.5rem;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 15px;
+}
+.hero p  {
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+.btn  {
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1rem;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.btn:hover  {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+}
+#counter  {
+  margin-top: 15px;
+  color: #888;
+  font-size: 0.9rem;
+}
+.features  {
+  display: flex;
+  gap: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.card  {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  flex: 1;
+  min-width: 200px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+.card h3  {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+.card p  {
+  color: #666;
+}
+
+body{
+    margin:0;
+        font-family:Arial, sans-serif;
+            background:url('https://i.pinimg.com/736x/b7/ed/56/b7ed567ee1754360654171f976bcb41b.jpg') no-repeat center center/cover;
+                min-height:100vh;
+                    color:white;
+                    }
+                    .container{
+                        backdrop-filter: blur(15px);
+                            background: rgba(255,255,255,0.15);
+                                border-radius:20px;
+                                    padding:30px;
+                                        width:90%;
+                                            max-width:550px;
+                                                margin:50px auto;
+                                                    box-shadow:0 0 25px rgba(0,0,0,0.4);
+                                                    }
+                                                    h1{text-align:center; margin-bottom:30px;} /* Spasi bawah judul */
+                                                    input, select, textarea{
+                                                        width:100%;
+                                                            padding:10px;
+                                                                margin:15px 0; /* spasi antar input */
+                                                                    border-radius:10px;
+                                                                        border:none;
+                                                                        }
+                                                                        button{
+                                                                            width:100%;
+                                                                                padding:12px;
+                                                                                    border:none;
+                                                                                        border-radius:15px;
+                                                                                            background:linear-gradient(45deg,#00ff88,#00cc66);
+                                                                                                color:white;
+                                                                                                    font-weight:bold;
+                                                                                                        cursor:pointer;
+                                                                                                            box-shadow:0 0 15px #00ff88;
+                                                                                                                transition:0.3s;
+                                                                                                                }
+                                                                                                                button:hover{
+                                                                                                                    transform:scale(1.05);
+                                                                                                                    }
+                                                                                                                    .keterangan{
+                                                                                                                        margin-top:15px;
+                                                                                                                            font-size:13px;
+                                                                                                                                text-align:center;
+                                                                                                                                    opacity:0.9;
+                                                                                                                                    }
+                                                                                                                                    .mediaFrame{
+                                                                                                                                        margin-top:20px;
+                                                                                                                                            padding:10px;
+                                                                                                                                                border-radius:15px;
+                                                                                                                                                    background:rgba(255,255,255,0.2);
+                                                                                                                                                        text-align:center;
+                                                                                                                                                        }
+                                                                                                                                                        .mediaFrame img{
+                                                                                                                                                            width:100%;
+                                                                                                                                                                max-height:300px;
+                                                                                                                                                                    border-radius:10px;
+                                                                                                                                                                        object-fit:cover;
+                                                                                                                                                                        }
+                                                                                                                                                                        .loading{
+                                                                                                                                                                            display:none;
+                                                                                                                                                                                position:fixed;
+                                                                                                                                                                                    width:100%;
+                                                                                                                                                                                        height:100%;
+                                                                                                                                                                                            background:black;
+                                                                                                                                                                                                top:0;
+                                                                                                                                                                                                    left:0;
+                                                                                                                                                                                                        justify-content:center;
+                                                                                                                                                                                                            align-items:center;
+                                                                                                                                                                                                                flex-direction:column;
+                                                                                                                                                                                                                    color:white;
+                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                    .loader{
+                                                                                                                                                                                                                        border:6px solid #f3f3f3;
+                                                                                                                                                                                                                            border-top:6px solid #00ff88;
+                                                                                                                                                                                                                                border-radius:50%;
+                                                                                                                                                                                                                                    width:50px;
+                                                                                                                                                                                                                                        height:50px;
+                                                                                                                                                                                                                                            animation:spin 1s linear infinite;
+                                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                                            @keyframes spin{
+                                                                                                                                                                                                                                                0%{transform:rotate(0deg);}
+                                                                                                                                                                                                                                                    100%{transform:rotate(360deg);}
+                                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                                                    .hidden{display:none;}</style>
+			
+			<script>
+				// INTERCEPT CONSOLE LOGS
+				const originalLog = console.log;
+				const originalWarn = console.warn;
+				const originalError = console.error;
+				const originalClear = console.clear;
+
+				function sendToParent(type, args) {
+					const message = args.map(arg => {
+						try {
+							return typeof arg === 'object' ? JSON.stringify(arg, null, 2) : String(arg);
+						} catch(e) {
+							return '[Circular Object]';
+						}
+					}).join(' ');
+					window.parent.postMessage({ type: 'console', level: type, payload: message }, '*');
+				}
+
+				console.log = (...args) => { originalLog(...args); sendToParent('log', args); };
+				console.warn = (...args) => { originalWarn(...args); sendToParent('warn', args); };
+				console.error = (...args) => { originalError(...args); sendToParent('error', args); };
+				console.clear = () => { originalClear(); window.parent.postMessage({ type: 'console-clear' }, '*'); };
+
+				window.onerror = function(message, source, lineno, colno, error) {
+					sendToParent('error', [message + (lineno ? ' (line ' + lineno + ')' : '')]);
+				};
+			</script>
+		</head>
+		<body>
+			<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ISC Quiz Mode Gampang</title>
+
+<style>
+body{
+    margin:0;
+        font-family:Arial, sans-serif;
+            background-size:cover;
+                background-position:center;
+                    background-repeat:no-repeat;
+                        color:white;
+                        }
+
+                        .overlay{
+                            background:rgba(0,0,0,0.75);
+                                min-height:100vh;
+                                    padding:20px;
+                                    }
+
+                                    .container{
+                                        max-width:700px;
+                                            margin:auto;
+                                                background:rgba(0,0,0,0.6);
+                                                    padding:20px;
+                                                        border-radius:15px;
+                                                        }
+
+                                                        h1{
+                                                            text-align:center;
+                                                                margin-bottom:30px;
+                                                                }
+
+                                                                .question{
+                                                                    margin-bottom:25px;
+                                                                    }
+
+                                                                    input{
+                                                                        width:100%;
+                                                                            padding:10px;
+                                                                                border-radius:8px;
+                                                                                    border:none;
+                                                                                        margin-top:10px;
+                                                                                        }
+
+                                                                                        button{
+                                                                                            padding:10px 20px;
+                                                                                                border:none;
+                                                                                                    border-radius:10px;
+                                                                                                        background:#00bfff;
+                                                                                                            color:white;
+                                                                                                                cursor:pointer;
+                                                                                                                    margin-top:20px;
+                                                                                                                    }
+
+                                                                                                                    .result{
+                                                                                                                        margin-top:30px;
+                                                                                                                            background:rgba(255,255,255,0.1);
+                                                                                                                                padding:15px;
+                                                                                                                                    border-radius:10px;
+                                                                                                                                    }
+                                                                                                                                    </style>
+                                                                                                                                    </head>
+                                                                                                                                    <body>
+
+                                                                                                                                    <div class="overlay">
+                                                                                                                                    <div class="container">
+
+                                                                                                                                    <h1>ISC QUIZ MODE GAMPANG</h1>
+
+                                                                                                                                    <div class="question">
+                                                                                                                                    1. Ilmuwan hukum orbit elips (1609)?
+                                                                                                                                    <input type="text" id="q1">
+                                                                                                                                    </div>
+
+                                                                                                                                    <div class="question">
+                                                                                                                                    2. Pengamat Supernova 1572?
+                                                                                                                                    <input type="text" id="q2">
+                                                                                                                                    </div>
+
+                                                                                                                                    <div class="question">
+                                                                                                                                    3. Penggagas teori relativitas umum?
+                                                                                                                                    <input type="text" id="q3">
+                                                                                                                                    </div>
+
+                                                                                                                                    <div class="question">
+                                                                                                                                    4. Negara peluncur satelit pertama 1957?
+                                                                                                                                    <input type="text" id="q4">
+                                                                                                                                    </div>
+
+                                                                                                                                    <div class="question">
+                                                                                                                                    5. Tokoh heliosentris 1543?
+                                                                                                                                    <input type="text" id="q5">
+                                                                                                                                    </div>
+
+                                                                                                                                    <button onclick="cekJawaban()">Kirim Jawaban</button>
+
+                                                                                                                                    <div class="result" id="hasil"></div>
+
+                                                                                                                                    </div>
+                                                                                                                                    </div>
+
+                                                                                                                                    <script>
+
+                                                                                                                                    // ===============================
+                                                                                                                                    // GANTI FOTO BACKGROUND DI SINI
+                                                                                                                                    // ===============================
+                                                                                                                                    const backgroundImage = "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3";
+                                                                                                                                    document.body.style.backgroundImage = "url('" + backgroundImage + "')";
+
+                                                                                                                                    // Reset saat reload
+                                                                                                                                    window.onload = function(){
+                                                                                                                                        q1.value=""; q2.value=""; q3.value=""; q4.value=""; q5.value="";
+                                                                                                                                        };
+
+                                                                                                                                        // Peringatan keluar
+                                                                                                                                        window.onbeforeunload = function(){
+                                                                                                                                            return "Anda dilarang keluar sebelum mengisi semuanya! Jika keluar jawaban akan direset.";
+                                                                                                                                            };
+
+                                                                                                                                            // Normalisasi teks
+                                                                                                                                            function normal(text){
+                                                                                                                                                return text.toLowerCase().replace(/[^a-z\s]/g,"").trim();
+                                                                                                                                                }
+
+                                                                                                                                                // Algoritma Levenshtein Distance
+                                                                                                                                                function levenshtein(a, b){
+                                                                                                                                                    const matrix = [];
+                                                                                                                                                        for(let i=0;i<=b.length;i++){ matrix[i]=[i]; }
+                                                                                                                                                            for(let j=0;j<=a.length;j++){ matrix[0][j]=j; }
+
+                                                                                                                                                                for(let i=1;i<=b.length;i++){
+                                                                                                                                                                        for(let j=1;j<=a.length;j++){
+                                                                                                                                                                                    if(b.charAt(i-1)==a.charAt(j-1)){
+                                                                                                                                                                                                    matrix[i][j]=matrix[i-1][j-1];
+                                                                                                                                                                                                                }else{
+                                                                                                                                                                                                                                matrix[i][j]=Math.min(
+                                                                                                                                                                                                                                                    matrix[i-1][j-1]+1,
+                                                                                                                                                                                                                                                                        matrix[i][j-1]+1,
+                                                                                                                                                                                                                                                                                            matrix[i-1][j]+1
+                                                                                                                                                                                                                                                                                                            );
+                                                                                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                                                                                                                                        return matrix[b.length][a.length];
+                                                                                                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                                                                                                        // Hitung skor dengan toleransi typo
+                                                                                                                                                                                                                                                                                                                                        function nilaiJawaban(input, correct){
+                                                                                                                                                                                                                                                                                                                                            input = normal(input);
+                                                                                                                                                                                                                                                                                                                                                correct = normal(correct);
+
+                                                                                                                                                                                                                                                                                                                                                    if(input==="") return 0;
+
+                                                                                                                                                                                                                                                                                                                                                        let distance = levenshtein(input, correct);
+                                                                                                                                                                                                                                                                                                                                                            let similarity = 1 - (distance / Math.max(input.length, correct.length));
+
+                                                                                                                                                                                                                                                                                                                                                                if(similarity >= 0.75) return 20;      // Hampir sama / typo kecil
+                                                                                                                                                                                                                                                                                                                                                                    else if(similarity >= 0.45) return 10; // Mendekati
+                                                                                                                                                                                                                                                                                                                                                                        else return 0;
+                                                                                                                                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                                                                                                                                        function cekJawaban(){
+                                                                                                                                                                                                                                                                                                                                                                            let skor = 0;
+
+                                                                                                                                                                                                                                                                                                                                                                                skor += nilaiJawaban(q1.value, "johannes kepler");
+                                                                                                                                                                                                                                                                                                                                                                                    skor += nilaiJawaban(q2.value, "tycho brahe");
+                                                                                                                                                                                                                                                                                                                                                                                        skor += nilaiJawaban(q3.value, "albert einstein");
+                                                                                                                                                                                                                                                                                                                                                                                            skor += nilaiJawaban(q4.value, "uni soviet");
+                                                                                                                                                                                                                                                                                                                                                                                                skor += nilaiJawaban(q5.value, "nicolaus copernicus");
+
+                                                                                                                                                                                                                                                                                                                                                                                                    let rank="";
+                                                                                                                                                                                                                                                                                                                                                                                                        if(skor===100){
+                                                                                                                                                                                                                                                                                                                                                                                                                rank="TINGGI";
+                                                                                                                                                                                                                                                                                                                                                                                                                    }else if(skor>=50){
+                                                                                                                                                                                                                                                                                                                                                                                                                            rank="DASAR";
+                                                                                                                                                                                                                                                                                                                                                                                                                                }else if(skor>=10){
+                                                                                                                                                                                                                                                                                                                                                                                                                                        rank="PEMULA";
+                                                                                                                                                                                                                                                                                                                                                                                                                                            }else{
+                                                                                                                                                                                                                                                                                                                                                                                                                                                    rank="BELUM ADA RANK";
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                            document.getElementById("hasil").innerHTML =
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                "Skor Anda: "+skor+"<br><br>"+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                    "Hasil Rank: "+rank+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                        "<br><br><button onclick='salinTeks()'>Salin Teks</button>"+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            "<br><br>Salin teks lalu kirim ke grup utama!";
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            }
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            function salinTeks(){
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                let text = document.getElementById("hasil").innerText;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    navigator.clipboard.writeText(text);
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        alert("Hasil berhasil disalin!");
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        </script>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        </body>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        </html>
+			<script>
+				try {
+					// INTERCEPT CONSOLE LOGS
+				const originalLog = console.log;
+				const originalWarn = console.warn;
+				const originalError = console.error;
+				const originalClear = console.clear;
+
+				function sendToParent(type, args) {
+					const message = args.map(arg => {
+						try {
+							return typeof arg === 'object' ? JSON.stringify(arg, null, 2) : String(arg);
+						} catch(e) {
+							return '[Circular Object]';
+						}
+					}).join(' ');
+					window.parent.postMessage({ type: 'console', level: type, payload: message }, '*');
+				}
+
+				console.log = (...args) => { originalLog(...args); sendToParent('log', args); };
+				console.warn = (...args) => { originalWarn(...args); sendToParent('warn', args); };
+				console.error = (...args) => { originalError(...args); sendToParent('error', args); };
+				console.clear = () => { originalClear(); window.parent.postMessage({ type: 'console-clear' }, '*'); };
+
+				window.onerror = function(message, source, lineno, colno, error) {
+					sendToParent('error', [message + (lineno ? ' (line ' + lineno + ')' : '')]);
+				};
+			
+
+                                                                                                                                                                                                                                                    document.getElementById("iscForm").addEventListener("submit", function(e){
+                                                                                                                                                                                                                                                        e.preventDefault();
+
+                                                                                                                                                                                                                                                            const nama = document.getElementById("nama").value.trim();
+                                                                                                                                                                                                                                                                const umur = parseInt(document.getElementById("umur").value);
+
+                                                                                                                                                                                                                                                                    if(nama.length < 2){
+                                                                                                                                                                                                                                                                            alert("Nama minimal 2 huruf!");
+                                                                                                                                                                                                                                                                                    return;
+                                                                                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                                                                                            const loading = document.getElementById("loadingScreen");
+                                                                                                                                                                                                                                                                                                const formPage = document.getElementById("formPage");
+                                                                                                                                                                                                                                                                                                    const resultPage = document.getElementById("resultPage");
+
+                                                                                                                                                                                                                                                                                                        loading.style.display="flex";
+
+                                                                                                                                                                                                                                                                                                            // Simulasi proses kirim data
+                                                                                                                                                                                                                                                                                                                setTimeout(function(){
+                                                                                                                                                                                                                                                                                                                        loading.style.display="none";
+                                                                                                                                                                                                                                                                                                                                formPage.style.display="none";
+                                                                                                                                                                                                                                                                                                                                        resultPage.classList.remove("hidden");
+
+                                                                                                                                                                                                                                                                                                                                                if(umur < 10){
+                                                                                                                                                                                                                                                                                                                                                            resultPage.innerHTML = "<h1>MAAF UMUR ANDA TIDAK MENCUKUPI</h1>";
+                                                                                                                                                                                                                                                                                                                                                                    } else {
+                                                                                                                                                                                                                                                                                                                                                                                resultPage.innerHTML = `
+                                                                                                                                                                                                                                                                                                                                                                                            <h1>SELAMAT ANDA TELAH BERHASIL JOIN MARGA ISC</h1>
+                                                                                                                                                                                                                                                                                                                                                                                                        <a href="https://chat.whatsapp.com/E1f8RKgAlheAcv3VvSyVCV" target="_blank">
+                                                                                                                                                                                                                                                                                                                                                                                                                    <button>JOIN MARGA ISC</button>
+                                                                                                                                                                                                                                                                                                                                                                                                                                </a>
+                                                                                                                                                                                                                                                                                                                                                                                                                                            `;
+                                                                                                                                                                                                                                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        },3000);
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        });
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        
+
+				try {
+					let count = 0;
+
+document.getElementById('clickBtn').addEventListener('click', function() {
+  count++;
+  document.getElementById('counter').textContent = 'Button clicked: ' + count + ' times';
+  
+  // Add a little animation
+  this.style.transform = 'scale(0.95)';
+  setTimeout(() => {
+    this.style.transform = 'translateY(-2px)';
+  }, 100);
+});
+
+console.log('Hello from ProLiveEditor!');
+console.log('Edit the code and see changes in real-time.');
+				} catch (err) {
+					console.error(err.message || err);
+				}
+				} catch (err) {
+					console.error(err.message || err);
+				}
+			</script>
+		</body>
+		</html>
+	
